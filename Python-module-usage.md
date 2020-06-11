@@ -10,15 +10,15 @@ profile_opencl_device(platform_id=0,
 ```
 `profile_opencl_device` returns a dictionary with the following entries:
 
+- `profiling overhead (time)` (in milliseconds, float)
+- `profiling overhead (percentage)` (str)
 - `command latency` (in milliseconds, float)
-- `device-device bandwidth` (dict with experiments of different bytes transferred)
-- `device-host bandwidth` (same)
 - `device-to-device transfer latency` (in milliseconds, float)
 - `device-to-host transfer latency` (in milliseconds, float)
-- `host-device bandwidth` (same)
 - `host-to-device transfer latency` (in milliseconds, float)
-- `profiling overhead (percentage)` (str)
-- `profiling overhead (time)` (in milliseconds, float)
+- `device-device bandwidth` (dict with experiments of different bytes transferred)
+- `device-host bandwidth` (same)
+- `host-device bandwidth` (same)
 
 The `kernel` command corresponds to the following function:
 ```python
@@ -42,7 +42,7 @@ profile_opencl_kernel(file,
 - `kernel` (str)
 
 Additionally, if `--inst-counts/-i` was used:
-- `instcounts` (dict with all the LLVM instruction set as keys and the corresponding counts as values)
+- `instcounts` (dict with the whole LLVM instruction set as keys and the corresponding counts as values)
 
 Additionally, if `--time-it/-t` was used:
 - `timeit` (dict with 3 entries corresponding to the measured time in the `hostcode`, `device` and `transfer`, in milliseconds)
