@@ -17,8 +17,8 @@ profile_opencl_device(platform_id=0,
 - `device-to-host transfer latency` (in milliseconds, float)
 - `host-to-device transfer latency` (in milliseconds, float)
 - `device-device bandwidth` (dict with experiments of different bytes transferred)
-- `device-host bandwidth` (same)
-- `host-device bandwidth` (same)
+- `device-host bandwidth` (dict with experiments of different bytes transferred)
+- `host-device bandwidth` (dict with experiments of different bytes transferred)
 
 The `kernel` command corresponds to the following function:
 ```python
