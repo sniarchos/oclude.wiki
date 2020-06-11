@@ -3,7 +3,7 @@
 The `oclude` module exports the `device` and `kernel` commands as 2 separate functions:
 
 The `device` command corresponds to the following function:
-```
+```python
 profile_opencl_device(platform_id=0,
                       device_id=0,
                       verbose=False)
@@ -21,7 +21,7 @@ profile_opencl_device(platform_id=0,
 - `profiling overhead (time)` (in milliseconds, float)
 
 The `kernel` command corresponds to the following function:
-```
+```python
 profile_opencl_kernel(file,
                       kernel,
                       gsize,
