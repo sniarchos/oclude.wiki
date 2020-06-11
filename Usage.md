@@ -1,0 +1,2 @@
+- [CLI Usage](https://github.com/zehanort/oclude/wiki/CLI-usage)
+- [Python module usage](https://github.com/zehanort/oclude/wiki/Python-module-usage)
