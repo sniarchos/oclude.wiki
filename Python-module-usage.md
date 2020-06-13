@@ -70,7 +70,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 ...     gsize=1024, lsize=128,
 ...     instcounts=True,
 ...     timeit=True,
-...     samples=3)
+...     samples=3
+... )
 >>>
 >>>
 >>> res = profile_opencl_kernel(**args)
