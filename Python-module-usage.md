@@ -38,11 +38,16 @@ profile_opencl_kernel(file,
 ```
 `profile_opencl_kernel` returns a dictionary with the following entries:
 - `original file` (str)
-- `instrumented file` (str or None if `--inst-counts/-i` was not used)
+- `instrumented file` (str or None if `instcounts=False`)
 - `kernel` (str)
+- `results` (list of dicts or `None` if `instcounts=False` and `timeit=False`)
 
-Additionally, if `--inst-counts/-i` was used:
+If `instcounts=True` and/or `timeit=True`, `results` is a list of dicts the length of which equals to `samples`.
+
+The i<sup>th</sup> dict of the `results` list holds the following information regarding the i<sup>th</sup> execution of the specified OpenCL kernel:
+
+If `instcounts=True`:
 - `instcounts` (dict with the whole LLVM instruction set as keys and the corresponding counts as values)
 
-Additionally, if `--time-it/-t` was used:
+If `timeit=True`:
 - `timeit` (dict with 3 entries corresponding to the measured time in the `hostcode`, `device` and `transfer`, in milliseconds)
