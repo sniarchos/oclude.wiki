@@ -41,3 +41,5 @@ optional arguments:
   --ignore-cache        do not use (possibly) cached info regarding the provided kernel file
   --no-cache-warnings   suppress cache-related warnings (e.g. cache too large)
 ```
+
+IMPORTANT NOTE: If a value greater than 1 is used for the `--samples/-s` flag, then the reported results (either from `--inst-counts/-i` or `--time-it/-t`) will be the **average** across all samples/executions of the specified OpenCL kernel.
