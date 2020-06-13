@@ -1,6 +1,8 @@
 `oclude` can be used as a Python 3 module.
 
-The `oclude` module exports the `device` and `kernel` commands as 2 separate functions:
+The `oclude` module exports the `device` and `kernel` commands as 2 separate functions.
+
+*The arguments of the following functions correspond to the arguments of the CLI, the documentation of which can be found [here](https://github.com/zehanort/oclude/wiki/CLI-usage).*
 
 The `device` command corresponds to the following function:
 ```python
