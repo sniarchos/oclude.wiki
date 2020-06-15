@@ -98,7 +98,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 >>>
 >>> pprint(res)
-{'instrumented file': '/home/sotiris/projects/thesis_projects/oclude/oclude/utils/.cache/instr_particle_double.cl',
+{'instrumented file': '<...>/oclude/utils/.cache/instr_particle_double.cl',
  'kernel': 'normalize_weights_kernel',
  'original file': 'tests/rodinia_kernels/particlefilter/particle_double.cl',
  'results': [{'instcounts': {'add': 583,
