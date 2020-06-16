@@ -27,7 +27,7 @@ The `kernel` command corresponds to the following function:
 profile_opencl_kernel(file,
                       kernel,
                       gsize,
-                      lsize,
+                      lsize=None,
                       platform_id=0,
                       device_id=0,
                       samples=1,
