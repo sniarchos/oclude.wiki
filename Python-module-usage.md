@@ -46,7 +46,7 @@ profile_opencl_kernel(file,
 
 If `instcounts=True` and/or `timeit=True`, `results` is a list of dicts the length of which equals to `samples`.
 
-The i<sup>th</sup> dict of the `results` list holds the following information regarding the i<sup>th</sup> execution of the specified OpenCL kernel:
+The i<sup>th</sup> dict of the `results` list holds the following information regarding the i<sup>th</sup> execution of the specified OpenCL kernel.
 
 If `instcounts=True`:
 - `instcounts` (dict with the whole LLVM instruction set as keys and the corresponding counts as values)
